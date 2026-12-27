@@ -186,6 +186,11 @@ A curated list of interesting and useful AI tools across different categories. E
     <th>Link</th>
   </tr>
   <tr>
+    <td><strong>Sofia</strong></td>
+    <td>Drafts social captions from photos sent through WhatsApp.</td>
+    <td><a href="https://www.sofia-post.com/en">Link</a></td>
+  </tr>
+  <tr>
     <td><strong>Jasper AI</strong></td>
     <td>AI writer for blog posts, ads, and marketing copy.</td>
     <td><a href="https://www.jasper.ai/">Link</a></td>
