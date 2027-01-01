@@ -65,8 +65,9 @@ A curated list of interesting and useful AI tools across different categories. E
 	<tr>
     <td><strong>Google Gemini</strong></td>
     <td>It is Google's flagship family of multimodal AI language models (e.g. Gemini 2.5 Flash/Pro/Pro Thinking), powering the Gemini chatbot and app to generate and interpret text, images, audio, video, code, and more across Google products and developer APIs</td>
-    <td><a href="https://gemini.google.com/app">Link</a></td>
+    <td><a href="https://gemini.google.com/app">Link</a></td>   </tr>   <tr>     <td><strong>Seb AI</strong></td>     <td>Free AI chat assistant with no sign-up needed, free S1 Mini/S1/S1 Pro/S2/Coder/S3 models, premium S4/S4.1, Seb AI Studio, and an API with tool calling and reasoning.</td>     <td><a href="https://sebaioffical.lovable.app">Link</a></td>
   </tr>
+	
 </table>
 
 ## 💻 AI IDEs & Agentic Development Environment
